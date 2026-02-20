@@ -250,11 +250,5 @@ mvn clean package
 
 Output: `target/calorie-macro-calculator-1.0.0-fat.jar`
 
-## License
 
-[Add your license information here]
-
-## Contributing
-
-[Add contribution guidelines here]
 
